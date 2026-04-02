@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+anaconda_projects/
+.virtual_documents/
+
+# Model files (too large for GitHub)
+saved_summary_model/
+results/
+
+# Data
+*.csv
+
+# Environment
+.env
